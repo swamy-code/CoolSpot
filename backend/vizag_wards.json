@@ -1,0 +1,1013 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "wardId": "w-104",
+        "wardName": "Gajuwaka Industrial Hub",
+        "wardNumber": 45,
+        "population": 84210,
+        "areaSqKm": 6.2,
+        "isPilotZone": true,
+        "center": [
+          17.69,
+          83.205
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              83.195,
+              17.685
+            ],
+            [
+              83.215,
+              17.685
+            ],
+            [
+              83.215,
+              17.695
+            ],
+            [
+              83.195,
+              17.695
+            ],
+            [
+              83.195,
+              17.685
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "wardId": "w-101",
+        "wardName": "Madhurawada IT Hill",
+        "wardNumber": 12,
+        "population": 62400,
+        "areaSqKm": 8.5,
+        "isPilotZone": true,
+        "center": [
+          17.785,
+          83.355
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              83.345,
+              17.775
+            ],
+            [
+              83.365,
+              17.775
+            ],
+            [
+              83.365,
+              17.795
+            ],
+            [
+              83.345,
+              17.795
+            ],
+            [
+              83.345,
+              17.775
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "wardId": "w-102",
+        "wardName": "MVP Colony Sector 1-5",
+        "wardNumber": 28,
+        "population": 58300,
+        "areaSqKm": 4.1,
+        "isPilotZone": true,
+        "center": [
+          17.735,
+          83.332
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              83.322,
+              17.728
+            ],
+            [
+              83.342,
+              17.728
+            ],
+            [
+              83.342,
+              17.742
+            ],
+            [
+              83.322,
+              17.742
+            ],
+            [
+              83.322,
+              17.728
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "wardId": "w-103",
+        "wardName": "Jagadamba Junction",
+        "wardNumber": 34,
+        "population": 91500,
+        "areaSqKm": 3.4,
+        "isPilotZone": true,
+        "center": [
+          17.712,
+          83.301
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              83.291,
+              17.705
+            ],
+            [
+              83.311,
+              17.705
+            ],
+            [
+              83.311,
+              17.719
+            ],
+            [
+              83.291,
+              17.719
+            ],
+            [
+              83.291,
+              17.705
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "wardId": "w-105",
+        "wardName": "Siripuram Civic Center",
+        "wardNumber": 19,
+        "population": 49200,
+        "areaSqKm": 3.1,
+        "isPilotZone": true,
+        "center": [
+          17.723,
+          83.315
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              83.305,
+              17.717
+            ],
+            [
+              83.325,
+              17.717
+            ],
+            [
+              83.325,
+              17.729
+            ],
+            [
+              83.305,
+              17.729
+            ],
+            [
+              83.305,
+              17.717
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "wardId": "w-106",
+        "wardName": "Maharani Peta",
+        "wardNumber": 22,
+        "population": 67100,
+        "areaSqKm": 3.8,
+        "isPilotZone": true,
+        "center": [
+          17.705,
+          83.308
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              83.298,
+              17.698
+            ],
+            [
+              83.318,
+              17.698
+            ],
+            [
+              83.318,
+              17.712
+            ],
+            [
+              83.298,
+              17.712
+            ],
+            [
+              83.298,
+              17.698
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "wardId": "w-107",
+        "wardName": "Gopalapatnam Junction",
+        "wardNumber": 50,
+        "population": 78900,
+        "areaSqKm": 5.4,
+        "isPilotZone": true,
+        "center": [
+          17.745,
+          83.235
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              83.225,
+              17.735
+            ],
+            [
+              83.245,
+              17.735
+            ],
+            [
+              83.245,
+              17.755
+            ],
+            [
+              83.225,
+              17.755
+            ],
+            [
+              83.225,
+              17.735
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "wardId": "w-108",
+        "wardName": "Pendurthi Town",
+        "wardNumber": 55,
+        "population": 71200,
+        "areaSqKm": 7.9,
+        "isPilotZone": true,
+        "center": [
+          17.785,
+          83.205
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              83.195,
+              17.775
+            ],
+            [
+              83.215,
+              17.775
+            ],
+            [
+              83.215,
+              17.795
+            ],
+            [
+              83.195,
+              17.795
+            ],
+            [
+              83.195,
+              17.775
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "wardId": "w-109",
+        "wardName": "Bheemunipatnam Coast",
+        "wardNumber": 4,
+        "population": 43100,
+        "areaSqKm": 9.8,
+        "isPilotZone": true,
+        "center": [
+          17.891,
+          83.452
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              83.44,
+              17.88
+            ],
+            [
+              83.465,
+              17.88
+            ],
+            [
+              83.465,
+              17.902
+            ],
+            [
+              83.44,
+              17.902
+            ],
+            [
+              83.44,
+              17.88
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "wardId": "w-110",
+        "wardName": "Rushikonda Beach & Hills",
+        "wardNumber": 15,
+        "population": 32500,
+        "areaSqKm": 6.7,
+        "isPilotZone": true,
+        "center": [
+          17.782,
+          83.385
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              83.375,
+              17.772
+            ],
+            [
+              83.395,
+              17.772
+            ],
+            [
+              83.395,
+              17.792
+            ],
+            [
+              83.375,
+              17.792
+            ],
+            [
+              83.375,
+              17.772
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "wardId": "w-111",
+        "wardName": "Daba Gardens Commercial",
+        "wardNumber": 40,
+        "population": 86400,
+        "areaSqKm": 2.9,
+        "isPilotZone": true,
+        "center": [
+          17.718,
+          83.305
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              83.299,
+              17.712
+            ],
+            [
+              83.311,
+              17.712
+            ],
+            [
+              83.311,
+              17.724
+            ],
+            [
+              83.299,
+              17.724
+            ],
+            [
+              83.299,
+              17.712
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "wardId": "w-112",
+        "wardName": "Akkayyapalem",
+        "wardNumber": 38,
+        "population": 74500,
+        "areaSqKm": 3.6,
+        "isPilotZone": true,
+        "center": [
+          17.731,
+          83.301
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              83.291,
+              17.723
+            ],
+            [
+              83.311,
+              17.723
+            ],
+            [
+              83.311,
+              17.739
+            ],
+            [
+              83.291,
+              17.739
+            ],
+            [
+              83.291,
+              17.723
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "wardId": "w-113",
+        "wardName": "Marripalem Colony",
+        "wardNumber": 48,
+        "population": 65800,
+        "areaSqKm": 4.5,
+        "isPilotZone": true,
+        "center": [
+          17.742,
+          83.265
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              83.255,
+              17.734
+            ],
+            [
+              83.275,
+              17.734
+            ],
+            [
+              83.275,
+              17.75
+            ],
+            [
+              83.255,
+              17.75
+            ],
+            [
+              83.255,
+              17.734
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "wardId": "w-114",
+        "wardName": "Sheela Nagar Logistics Zone",
+        "wardNumber": 60,
+        "population": 59100,
+        "areaSqKm": 5.8,
+        "isPilotZone": true,
+        "center": [
+          17.71,
+          83.235
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              83.225,
+              17.7
+            ],
+            [
+              83.245,
+              17.7
+            ],
+            [
+              83.245,
+              17.72
+            ],
+            [
+              83.225,
+              17.72
+            ],
+            [
+              83.225,
+              17.7
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "wardId": "w-115",
+        "wardName": "Pedagantyada Industrial",
+        "wardNumber": 65,
+        "population": 88900,
+        "areaSqKm": 6.9,
+        "isPilotZone": true,
+        "center": [
+          17.665,
+          83.185
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              83.175,
+              17.655
+            ],
+            [
+              83.195,
+              17.655
+            ],
+            [
+              83.195,
+              17.675
+            ],
+            [
+              83.175,
+              17.675
+            ],
+            [
+              83.175,
+              17.655
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "wardId": "w-116",
+        "wardName": "Ukkunagaram Township",
+        "wardNumber": 70,
+        "population": 46700,
+        "areaSqKm": 11.2,
+        "isPilotZone": true,
+        "center": [
+          17.635,
+          83.165
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              83.145,
+              17.62
+            ],
+            [
+              83.185,
+              17.62
+            ],
+            [
+              83.185,
+              17.65
+            ],
+            [
+              83.145,
+              17.65
+            ],
+            [
+              83.145,
+              17.62
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "wardId": "w-117",
+        "wardName": "Vizag Steel Plant Sector 1",
+        "wardNumber": 75,
+        "population": 94100,
+        "areaSqKm": 14.5,
+        "isPilotZone": true,
+        "center": [
+          17.625,
+          83.195
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              83.175,
+              17.61
+            ],
+            [
+              83.215,
+              17.61
+            ],
+            [
+              83.215,
+              17.64
+            ],
+            [
+              83.175,
+              17.64
+            ],
+            [
+              83.175,
+              17.61
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "wardId": "w-118",
+        "wardName": "Simhachalam Reserve Forest Foothills",
+        "wardNumber": 80,
+        "population": 29400,
+        "areaSqKm": 12.8,
+        "isPilotZone": true,
+        "center": [
+          17.768,
+          83.252
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              83.235,
+              17.755
+            ],
+            [
+              83.27,
+              17.755
+            ],
+            [
+              83.27,
+              17.781
+            ],
+            [
+              83.235,
+              17.781
+            ],
+            [
+              83.235,
+              17.755
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "wardId": "w-119",
+        "wardName": "Sujatha Nagar",
+        "wardNumber": 85,
+        "population": 52400,
+        "areaSqKm": 5.1,
+        "isPilotZone": true,
+        "center": [
+          17.755,
+          83.215
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              83.205,
+              17.745
+            ],
+            [
+              83.225,
+              17.745
+            ],
+            [
+              83.225,
+              17.765
+            ],
+            [
+              83.205,
+              17.765
+            ],
+            [
+              83.205,
+              17.745
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "wardId": "w-120",
+        "wardName": "Vepagunta Crossroad",
+        "wardNumber": 90,
+        "population": 68300,
+        "areaSqKm": 6.3,
+        "isPilotZone": true,
+        "center": [
+          17.77,
+          83.23
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              83.22,
+              17.76
+            ],
+            [
+              83.24,
+              17.76
+            ],
+            [
+              83.24,
+              17.78
+            ],
+            [
+              83.22,
+              17.78
+            ],
+            [
+              83.22,
+              17.76
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "wardId": "w-121",
+        "wardName": "Chinna Gantyada",
+        "wardNumber": 92,
+        "population": 63100,
+        "areaSqKm": 4.8,
+        "isPilotZone": true,
+        "center": [
+          17.678,
+          83.215
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              83.205,
+              17.668
+            ],
+            [
+              83.225,
+              17.668
+            ],
+            [
+              83.225,
+              17.688
+            ],
+            [
+              83.205,
+              17.688
+            ],
+            [
+              83.205,
+              17.668
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "wardId": "w-122",
+        "wardName": "Mulagada Navy Coastal Zone",
+        "wardNumber": 95,
+        "population": 77400,
+        "areaSqKm": 5.6,
+        "isPilotZone": true,
+        "center": [
+          17.685,
+          83.275
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              83.265,
+              17.675
+            ],
+            [
+              83.285,
+              17.675
+            ],
+            [
+              83.285,
+              17.695
+            ],
+            [
+              83.265,
+              17.695
+            ],
+            [
+              83.265,
+              17.675
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "wardId": "w-123",
+        "wardName": "Arilova Health City",
+        "wardNumber": 98,
+        "population": 59800,
+        "areaSqKm": 4.9,
+        "isPilotZone": true,
+        "center": [
+          17.765,
+          83.325
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              83.315,
+              17.755
+            ],
+            [
+              83.335,
+              17.755
+            ],
+            [
+              83.335,
+              17.775
+            ],
+            [
+              83.315,
+              17.775
+            ],
+            [
+              83.315,
+              17.755
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "wardId": "w-124",
+        "wardName": "Anandapuram Valley",
+        "wardNumber": 8,
+        "population": 38200,
+        "areaSqKm": 15.2,
+        "isPilotZone": true,
+        "center": [
+          17.865,
+          83.385
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              83.365,
+              17.845
+            ],
+            [
+              83.405,
+              17.845
+            ],
+            [
+              83.405,
+              17.885
+            ],
+            [
+              83.365,
+              17.885
+            ],
+            [
+              83.365,
+              17.845
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
